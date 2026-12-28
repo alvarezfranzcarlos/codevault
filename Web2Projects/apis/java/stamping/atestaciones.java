@@ -24,7 +24,10 @@ public class atestaciones {
         String base64Data = Base64.getEncoder().encodeToString(json.getBytes("UTF-8"));
 
         // 4. Token de acceso proporcionado por Stamping.io
-        String token = "98cdb8c28f159e8021b736173b9dbe8fa1d8a6d4bc68bf40f6448b05d7a";
+        String token = System.getenv("STAMPING_API_TOKEN");
+        if (token == null || token.isBlank()) {
+            throw new IllegalStateException("Falta la variable de entorno STAMPING_API_TOKEN");
+        }
 
         // 5. Construir la URL de la API
         String url = String.format(

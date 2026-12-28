@@ -16,7 +16,10 @@ public class ReportarIncidente {
         String firma = "Autorizado digitalmente por Carlos Fernández";
 
         // Token de acceso (puedes reemplazarlo si usas autenticación básica)
-        String token = "98cdb8c28f159e8021b736173b9dbe8fa1d8a6d4bc68bf40f6448b05d7a";
+        String token = System.getenv("STAMPING_API_TOKEN");
+        if (token == null || token.isBlank()) {
+            throw new IllegalStateException("Falta la variable de entorno STAMPING_API_TOKEN");
+        }
 
         // Construcción del body JSON
         String jsonBody = String.format("""
