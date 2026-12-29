@@ -1,31 +1,32 @@
 # CodeVault
-A repository of programming projects organized by themes and languages.
 
-By Franz Alvarez
+Projects and code samples by **Franz Alvarez**, software architect working on AI agents, banking
+systems and blockchain.
 
-## Structure
-- **WebDevelopment**: 
-  - JavaScript Basics: Variables, Loops, Functions, and Objects.
-  - Projects: Small web apps like a Calculator and To-Do List.
+## Start here
 
-- **Algorithms**:
-  - Sorting algorithms (Bubble Sort, Quick Sort, etc.).
-  - Recursive functions (Factorial, Fibonacci).
+**[Bank support agents](AI/bank-support-agents)** (Python, LangGraph, Claude): a router and two
+specialist agents for a fictional bank, with answers that must cite their source, tool calling, and
+human approval before any sensitive action. It runs offline and has automated tests.
 
-- **CreativeProjects**:
-  - Data Visualization (Bar charts, Line charts, etc.).
-  - Fun Games (Tic-Tac-Toe, Snake Game, Pong).
+**[Digital promissory note](Web3Projects/SmartContracts/PagareDigital.sol)** (Solidity): a contract
+that registers promissory notes with their due date and document hash. Payment is simulated.
 
-## How to Use
-Clone the repository and explore the folders to find examples and starter code for various projects.
+## Contents
+
+| Folder | What it has |
+|---|---|
+| [AI](AI) | Agents with retrieval, tools and human approval |
+| [Web3Projects](Web3Projects) | Solidity contracts and notes on Bitcoin transactions |
+| [Web2Projects](Web2Projects) | API clients, an order state machine, D3 charts and small games |
+| [Algorithms](Algorithms) | Arrays, lists, strings, sorting, recursion and streams in Java, Python and JavaScript |
+| [WebDevelopment](WebDevelopment) | JavaScript basics, a calculator and a to-do list |
+
+## Get the code
 
 ```bash
-git clone https://github.com/alvarezfranzcarlos/codevault.git
+git clone --recurse-submodules https://github.com/alvarezfranzcarlos/codevault.git
+```
 
-
-mvn io.quarkus:quarkus-maven-plugin:3.0.0.Final:create \
-  -DprojectGroupId=com.vulcan \
-  -DprojectArtifactId=backend-test \
-  -DclassName="com.vulcan.GreetingResource" \
-  -Dpath="/api"
-  
+The Stamping.io samples in `Web2Projects/apis` read their token from the `STAMPING_API_TOKEN`
+environment variable.
