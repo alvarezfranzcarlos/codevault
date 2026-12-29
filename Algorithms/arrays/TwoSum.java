@@ -7,7 +7,7 @@ import java.util.Set;
 import java.util.stream.*;
 import java.lang.StringBuilder;
 
-public class Solution2 {
+public class TwoSum {
 
     public int[] getIndex(int[] nums, int target) {
         Map<Integer, Integer> map = new HashMap<>();
@@ -29,7 +29,7 @@ public class Solution2 {
     public static void main(String[] args) {
         int[] nums = { 2, 5, 6, 7, 19 };
         int target = 12;
-        Solution2 sol = new Solution2();
+        TwoSum sol = new TwoSum();
         int[] result = sol.getIndex(nums, target);
 
         System.out.println(Arrays.toString(result));

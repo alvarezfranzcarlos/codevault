@@ -1,4 +1,5 @@
 import javafx.application.Application;
+import javafx.scene.Group;
 import javafx.scene.Scene;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
@@ -25,7 +26,7 @@ public class PongGame extends Application {
         Canvas canvas = new Canvas(WIDTH, HEIGHT);
         GraphicsContext gc = canvas.getGraphicsContext2D();
 
-        Scene scene = new Scene(canvas.getParent(), WIDTH, HEIGHT, Color.BLACK);
+        Scene scene = new Scene(new Group(canvas), WIDTH, HEIGHT, Color.BLACK);
         scene.setOnKeyPressed(e -> {
             if (e.getCode() == KeyCode.W)
                 upPressed = true;

@@ -32,13 +32,13 @@ public class MergeTwoLists {
     }
 
     public static void main(String[] args) {
-        Solution2 solution2 = new Solution2();
+        MergeTwoLists merger = new MergeTwoLists();
         int[] intArr1 = { 1, 3, 5, 7, 9, 11 };
         int[] intArr2 = { 2, 4, 5, 6, 8 };
 
-        ListNode node1 = solution2.convertArrayToListNode(intArr1);
-        ListNode node2 = solution2.convertArrayToListNode(intArr2);
-        ListNode result = solution2.getNext(node1, node2);
+        ListNode node1 = merger.convertArrayToListNode(intArr1);
+        ListNode node2 = merger.convertArrayToListNode(intArr2);
+        ListNode result = merger.getNext(node1, node2);
 
         ListNode currentNode = result;
         while (currentNode != null) {

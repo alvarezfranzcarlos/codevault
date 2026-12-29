@@ -1,5 +1,9 @@
 public class StateMachine {
 
+    public enum OrderStatus { PENDIENTE, EN_REVISION, EJECUTADA, COMPLETADA, CANCELADA }
+
+    public enum OrderEvent { REVISAR, EJECUTAR, CONFIRMAR, CANCELAR }
+
     public OrderStatus next(OrderStatus current, OrderEvent trigger) {
         return switch (current) {
             case PENDIENTE -> {

@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.stream.Collectors;
 
-public class Solution {
+public class RemoveDuplicates {
     public int[] removeDup(int[] array) {
 
         int n = array.length;
@@ -29,7 +29,7 @@ public class Solution {
             }
 
         }
-        return temp;
+        return Arrays.copyOf(temp, uniqCount);
 
     }
 
@@ -43,12 +43,12 @@ public class Solution {
     }
 
     public static void main(String[] args) {
-        Solution solution = new Solution();
+        RemoveDuplicates remover = new RemoveDuplicates();
         int[] intArr = { 6, 1, 5, 3, 1, 4, 2, 8, 5, 6 };
-        int[] result = solution.removeDup(intArr);
+        int[] result = remover.removeDup(intArr);
         System.out.println("Arrays: " + Arrays.toString(result));
 
-        int[] resultL = solution.removeDupL(intArr);
-        System.out.println("Labda: " + Arrays.toString(resultL));
+        int[] resultL = remover.removeDupL(intArr);
+        System.out.println("Lambda: " + Arrays.toString(resultL));
     }
 }

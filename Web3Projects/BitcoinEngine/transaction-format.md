@@ -1,3 +1,8 @@
+# Formato de una transacción de Bitcoin
+
+Pseudocódigo de la estructura, no es código ejecutable.
+
+```text
 Transaction {
     version: int32,  // Versión del formato de transacción. Permite futuras actualizaciones del protocolo.
 
@@ -19,3 +24,4 @@ Transaction {
 
     locktime: int    // Define cuándo esta transacción puede ser añadida a un bloque (por altura o por timestamp).
 }
+```

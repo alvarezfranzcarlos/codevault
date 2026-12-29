@@ -1,5 +1,5 @@
-import java.util.HashMap;
 import java.util.*;
+import java.util.stream.Collectors;
 
 public class EasyRemoveChar {
     public List<String> strStr(String input) {
@@ -14,7 +14,7 @@ public class EasyRemoveChar {
     public static void main(String[] args) {
         EasyRemoveChar easyRemoveChar = new EasyRemoveChar();
 
-        int result = easyRemoveChar.strStr("wesadbutsad!! .");
-        System.out.println("index 1:" + result);
+        List<String> result = easyRemoveChar.strStr("wesadbutsad!! .");
+        System.out.println("words: " + result);
     }
 }
